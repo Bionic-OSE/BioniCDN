@@ -2,4 +2,4 @@
 # (https://github.com/Bionic-OSE/BioniCDN/blob/main/Patchinfo/PIF-Hikaru3/BioniDKU%20OSXEv3/Servicinfo.ps1)
 
 $global:servicer = "6.8.4"
-$global:tag = "508_osxev3"
+$global:tag = "509_osxev3"
